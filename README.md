@@ -15,9 +15,9 @@ Ce qui est important pour ce public : Pour découvrir les secrets de la colonie 
 
 ### La concurrence
 
-| Jeu comparable | Ses forces | Ses faiblesses | Ce qui nous distingue |
-| Subnautica 2| Vraiment un bon jeu d'histoire avec beaucoup de matériaux d'artisanat différents et l'exploration de plusieurs zones. | Assez répétitif et pas grand-chose à faire après avoir terminé l'histoire. | Mon jeu comprendra d'autres éléments chimiques que vous devrez mélanger pour créer d'autres nécessités afin de soutenir votre vaisseau et vos besoins. Il y aura également une phase post-histoire où vous aurez le choix de vivre sur place et de faire un rapport par communication à longue distance, de retourner sur Terre et de présenter vos découvertes en personne, ou vous pourrez plonger encore plus loin pour accéder à une phase post-jeu secrète. |
-| ... | ... | ... | ... |
+| Jeu comparable | Ses forces | Ses faiblesses | Ce qui nous distingue |<br>
+| Subnautica 2| Vraiment un bon jeu d'histoire avec beaucoup de matériaux d'artisanat différents et l'exploration de plusieurs zones. | Assez répétitif et pas grand-chose à faire après avoir terminé l'histoire. | Mon jeu comprendra d'autres éléments chimiques que vous devrez mélanger pour créer d'autres nécessités afin de soutenir votre vaisseau et vos besoins. Il y aura également une phase post-histoire où vous aurez le choix de vivre sur place et de faire un rapport par communication à longue distance, de retourner sur Terre et de présenter vos découvertes en personne, ou vous pourrez plonger encore plus loin pour accéder à une phase post-jeu secrète. |<br>
+| ... | ... | ... | ... |<br>
 | ... | ... | ... | ... |
 
 ## 2. Le concept

@@ -34,15 +34,10 @@ Ce qui est important pour ce public : Pour découvrir les secrets de la colonie 
 - **Le fun** (source de plaisir pour ce type de joueur, sans utiliser le mot fun) : Découvrir différents éléments, jouer et s’amuser avec des amis, explorer différents environnements et survivre dans l’atmosphère spatiale.
 - **Le flow** (comment le défi s'équilibre avec les capacités du joueur) : Il y a différents modes parmi lesquels choisir selon les compétences du joueur. Il y a le mode normal qui te donne des vies infinies et un mode confortable/facile avec des indices pour t'aider à fabriquer des objets et autres choses pour rendre la partie simple. Il y a le mode difficile qui ne te donne que trois vies et une expérience de jeu plutôt moyenne/difficile. Et bien sûr, il y a le mode hardcore qui ne te donne qu’une seule vie et qui augmente la difficulté du jeu de façon exponentielle.
 - **Les mécaniques** :
-    - Objectif, condition de victoire, condition de défaite : ...
-    - Mécanique cœur : ...
-    - Mécanique secondaire : ...
-- **La boucle et les phases de jeu** :
-    - Boucle (action → rétroaction → récompense) : ...
-    - Phase 1 : ... (transition : ...)
-    - Phase 2 : ... (transition : ...)
-- **L'agentivité** (quels choix significatifs a le joueur ?) : ...
-- **La narration** (personnage, désir, besoin, lien avec la mécanique cœur) : ...
+    - Objectif, condition de victoire, condition de défaite : Découvrez ce qui est arrivé à la colonie spatiale et choisissez quoi faire ensuite. Pour gagner, vous devez comprendre ce qui leur est arrivé et obtenir la bonne fin. Pour perdre, vous devez mourir ou obtenir la mauvaise fin.
+    - Mécanique cœur : Fabriquer des choses, mouvement, survivre.
+    - Mécanique secondaire : Découvrir de nouvelles journaux de données, explorer différentes planètes liées à l'histoire.
+- **La narration** (personnage, désir, besoin, lien avec la mécanique cœur) : Ton désir est de comprendre où tu es et pourquoi tu es là. Ce dont tu as besoin, ce sont les nécessités de survie de base (eau, nourriture et technologie). Tout cela tourne autour de la survie, de la préparation de nourriture comestible et de se déplacer pour trouver de nouvelles choses utiles à l'intrigue.
 
 ### En quoi le concept répond aux attentes du public
 

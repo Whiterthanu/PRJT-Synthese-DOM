@@ -1,1 +1,131 @@
-# PRJT-Synthese-DOM
+# Titre du jeu
+
+Phrase choc : Toi (et tes amis si tu joues avec quelqu'un) vous vous réveillez sur une planète dans un vaisseau écrasé, étourdis et avec la mémoire perdue.
+
+- Type de projet : jeu vidéo
+- Auteur : Moi
+
+## 1. L'analyse des besoins
+
+### Le public cible
+
+Nommer le public cible (ex. : les joueurs de 16 à 25 ans qui aiment les jeux de plateforme difficiles) : Pour les joueurs de 10 à 13 ans et plus qui aiment les jeux d'exploration, riches en histoires et axés sur la survivabilité.
+
+Ce qui est important pour ce public : Pour découvrir les secrets de la colonie spatiale abandonnée.
+
+### La concurrence
+
+| Jeu comparable | Ses forces | Ses faiblesses | Ce qui nous distingue |
+| Subnautica 2| Vraiment un bon jeu d'histoire avec beaucoup de matériaux d'artisanat différents et l'exploration de plusieurs zones. | Assez répétitif et pas grand-chose à faire après avoir terminé l'histoire. | Mon jeu comprendra d'autres éléments chimiques que vous devrez mélanger pour créer d'autres nécessités afin de soutenir votre vaisseau et vos besoins. Il y aura également une phase post-histoire où vous aurez le choix de vivre sur place et de faire un rapport par communication à longue distance, de retourner sur Terre et de présenter vos découvertes en personne, ou vous pourrez plonger encore plus loin pour accéder à une phase post-jeu secrète. |
+| ... | ... | ... | ... |
+| ... | ... | ... | ... |
+
+## 2. Le concept
+
+- Catégorie et genre : Survie, riche en histoire, multijoueur et horreur psychologique
+- Plateforme(s) : PC et console
+- Le concept en une phrase (un personnage, un objectif, un obstacle) : Le but du jeu est que vous (et vos amis, si vous choisissez de jouer avec quelqu'un) soyez envoyés explorer une colonie spatiale dans une autre galaxie et découvriez rapidement qu'elle est abandonnée et que seuls des archives subsistent, et pourtant, vous avez un étrange sentiment d'être observé par quelque chose ou par plusieurs entités.
+- Durée d'une partie et rejouabilité (pourquoi recommencer ?) : Le jeu est assez long, donc il n'est pas vraiment fait pour être rejoué, mais si tu devais le rejouer, ce serait pour les fins alternatives.
+
+### Les éléments importants appliqués au projet
+
+<!-- Au minimum 4 éléments présentés : au moins fun, flow, mécaniques ou boucle/phases de jeu, agentivité ou narration -->
+
+- **Le fun** (source de plaisir pour ce type de joueur, sans utiliser le mot fun) : ...
+- **Le flow** (comment le défi s'équilibre avec les capacités du joueur) : ...
+- **Les mécaniques** :
+    - Objectif, condition de victoire, condition de défaite : ...
+    - Mécanique cœur : ...
+    - Mécanique secondaire : ...
+- **La boucle et les phases de jeu** :
+    - Boucle (action → rétroaction → récompense) : ...
+    - Phase 1 : ... (transition : ...)
+    - Phase 2 : ... (transition : ...)
+- **L'agentivité** (quels choix significatifs a le joueur ?) : ...
+- **La narration** (personnage, désir, besoin, lien avec la mécanique cœur) : ...
+
+### En quoi le concept répond aux attentes du public
+
+...
+
+## 3. La direction artistique (moodboard)
+
+Insérez l'image ici
+
+- Style visuel (pixel art, 2D dessiné, 3D, etc.) et pourquoi il convient au jeu : ...
+- Palette (nommez l'ambiance, ex. : Sunset Miami vibe) : ...
+    - Quel est le lien avec le projet? ...
+- Typographies (au moins 2 graisses, pour le titre et l'interface) : ...
+    - Quel est le lien avec le projet? ...
+- Ambiance sonore et musique : ...
+
+## 4. La maquette
+
+- Croquis de l'interface (écran principal, HUD, menu) :
+
+Insérez l'image ici
+
+- Diagramme des mécaniques ou phases de jeu (phases, conditions de transition, victoire et défaite) :
+
+Insérez l'image ici
+
+## 5. Le plan de développement
+
+### Préproduction
+
+- Tâche : ...
+- Tâche : ...
+- Tâche : ...
+- Intervenants : ...
+- Livrable de fin de phase : ...
+
+### Production
+
+- Tâche : ...
+- Tâche : ...
+- Tâche : ...
+- Intervenants : ...
+- Livrable de fin de phase : ...
+
+### Postproduction
+
+- Tâche : ...
+- Tâche : ...
+- Tâche : ...
+- Intervenants : ...
+- Livrable de fin de phase : ...
+
+### Opération
+
+- Tâche : ...
+- Tâche : ...
+- Tâche : ...
+- Intervenants : ...
+- Livrable (ou mesure de succès) : ...
+
+### Les risques
+
+- Risque 1 : ... (solution : ...)
+- Risque 2 : ... (solution : ...)
+
+## 6. Le plan de financement
+
+| Palier | Récompense |
+|---|---|
+| 1 | ... |
+| 2 | ... |
+| 3 | ... |
+
+- Promotion de la campagne (1 stratégie) : ... (pourquoi elle rejoint le public cible : ...)
+
+## 7. La conclusion
+
+- Ce qui rend le projet innovant : ...
+- Ce qui le distingue de la concurrence : ...
+- Pourquoi il pourrait attirer des contributeurs : ...
+
+## 8. Sources et crédits
+
+- « Titre de l'image », par ..., [Source](lien), [Licence](lien)
+- « Titre du son », par ..., [Source](lien), [Licence](lien)
+- Contenu généré par IA : outil et version, requête utilisée : ...

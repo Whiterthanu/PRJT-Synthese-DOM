@@ -58,7 +58,7 @@ Ce qui est important pour ce public : Pour découvrir les secrets de la colonie 
 
 - Croquis de l'interface (écran principal, HUD, menu) :
 
-Insérez l'image ici
+<img src="./"
 
 - Diagramme des mécaniques ou phases de jeu (phases, conditions de transition, victoire et défaite) :
 

@@ -62,7 +62,7 @@ Ce qui est important pour ce public : Pour découvrir les secrets de la colonie 
 
 - Diagramme des mécaniques ou phases de jeu (phases, conditions de transition, victoire et défaite) :
 
-Insérez l'image ici
+<img src="./diagramme.png">
 
 ## 5. Le plan de développement
 

@@ -92,35 +92,33 @@ Mon jeu répond aux attentes des joueurs qui aiment explorer et découvrir des h
 
 ### Opération
 
-- Tâche : ...
-- Tâche : ...
-- Tâche : ...
-- Intervenants : ...
-- Livrable (ou mesure de succès) : ...
+- Tâche : Publier le jeu sur PC et console.
+- Tâche : Corriger les problèmes signalés par les joueurs (si ça arrive).
+- Tâche : Ajouter de nouvelles mises à jour et du nouveau contenu.
+- Intervenants : Moi et programmeurs.
+- Livrable (ou mesure de succès) : Un jeu qui fonctionne bien et qui reçoit des mises à jour souvant.
 
 ### Les risques
 
-- Risque 1 : ... (solution : ...)
-- Risque 2 : ... (solution : ...)
+- Risque 1 : Le jeu pourrait devenir trop gros et difficile à terminer. (solution : commencer par les éléments les plus importants et ajouter le reste petit à petit)
+- Risque 2 : Il pourrait y avoir plusieurs bugs et problèmes de performance. (solution : Tester le jeu régulièrement pendant sa création)
 
 ## 6. Le plan de financement
 
 | Palier | Récompense |
 |---|---|
-| 1 | ... |
-| 2 | ... |
-| 3 | ... |
+| 5$ | Votre nom dans les remerciements du jeu. |
+| 15$ | Un fond d'écran exclusif et votre nom dans les remerciements. |
+| 40$ | Un accès au jeu avant sa sortie officielle (early-access) et les récompenses précédentes. |
 
-- Promotion de la campagne (1 stratégie) : ... (pourquoi elle rejoint le public cible : ...)
+- Promotion de la campagne (1 stratégie) : Publier une courte vidéo de présentation du jeu sur des shorts (tiktok, youtube, instagram, etc.). Celle-ci montrera les planètes, les créatures et quelques moments inquiétants du jeu. (pourquoi elle rejoint le public cible : Les joueurs qui aiment les jeux de survie et d'exploration pourront rapidement voir le genre d'expérience que le jeu propose et auront envie d'en découvrir davantage)
 
 ## 7. La conclusion
 
-- Ce qui rend le projet innovant : ...
-- Ce qui le distingue de la concurrence : ...
-- Pourquoi il pourrait attirer des contributeurs : ...
+- Ce qui rend le projet innovant : Le mélange entre la survie, l'exploration spatiale et les éléments chimiques que les joueurs devront combiner pour fabriquer des objets et répondre à leurs besoins.
+- Ce qui le distingue de la concurrence : Le jeu propose plusieurs planètes à explorer, une histoire remplie de mystères et différentes fins. Il y aura aussi du contenu à découvrir après avoir terminé l'histoire principale.
+- Pourquoi il pourrait attirer des contributeurs : Le jeu englobe une grande aventure spatiale avec beaucoup de choses à découvrir. Le mélange entre l'exploration, la survie, l'horreur et le multijoueur pourrait attirer plusieurs types de joueurs.
 
 ## 8. Sources et crédits
 
 - « Titre de l'image », par ..., [Source](lien), [Licence](lien)
-- « Titre du son », par ..., [Source](lien), [Licence](lien)
-- Contenu généré par IA : outil et version, requête utilisée : ...

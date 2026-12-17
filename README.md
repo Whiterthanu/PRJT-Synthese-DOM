@@ -45,7 +45,7 @@ Ce qui est important pour ce public : Pour découvrir les secrets de la colonie 
 
 ## 3. La direction artistique (moodboard)
 
-<img src="./abdallah-adam_moodboard">
+<img src="./abdallah-adam_moodboard.png">
 
 - Style visuel (pixel art, 2D dessiné, 3D, etc.) et pourquoi il convient au jeu : ...
 - Palette (nommez l'ambiance, ex. : Sunset Miami vibe) : ...

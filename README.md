@@ -121,4 +121,4 @@ Mon jeu répond aux attentes des joueurs qui aiment explorer et découvrir des h
 
 ## 8. Sources et crédits
 
-- « Space game background pack 01 », par GameDev Market, [Source]([lien](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhXhiN3iF4rLNTgTXGKeLePbK8VUAWk2-IO14hxQwktF_lLS0AO5rajN0&s=10))
+- « Space game background pack 01 », par GameDev Market, [Source]((https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhXhiN3iF4rLNTgTXGKeLePbK8VUAWk2-IO14hxQwktF_lLS0AO5rajN0&s=10))
